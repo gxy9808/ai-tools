@@ -1,12 +1,13 @@
 # ai-tools
 
-Collection of AI-related utility scripts and tools.
+AI 相关实用脚本与工具集 / Collection of AI-related utility scripts and tools.
 
 ## Scripts
 
 ### stats_logprobs
 
-Statistics tool for NPU (Huawei Ascend) benchmark evaluation results.
+Statistics tool for LLM benchmark evaluation results (platform-agnostic, works with
+NPU / GPU / any inference backend).
 Parses prediction/review JSONL outputs and generates a summary CSV containing
 per-question output token length, mean logprob, accuracy, and group-level statistics.
 Dataset name, result, and sampling parameters (temperature / top_k / top_p) are
