@@ -26,7 +26,7 @@ def load_sampling_params(base_dir):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="统计 NPU 评测预测结果的 logprob 与 acc，输出整体汇总 CSV")
+        description="统计评测预测结果的 logprob 与 acc，输出整体汇总 CSV（支持任意推理平台，如 NPU/GPU）")
     parser.add_argument("--base_dir", required=True,
                         help="评测结果根目录，例如 D:/project/code/m3-a5/npu/20260819_220800")
     parser.add_argument("--dataset", required=True,
