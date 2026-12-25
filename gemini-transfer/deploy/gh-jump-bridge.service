@@ -1,0 +1,13 @@
+[Unit]
+Description=gh-jump-bridge remote jump-host daemon
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/ai-tools/gemini-transfer
+ExecStart=%h/ai-tools/gemini-transfer/deploy/start_agent.sh
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

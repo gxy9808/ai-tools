@@ -1,0 +1,9 @@
+.env
+config.json
+nodes.json
+fetched_logs/
+.gh-jump-bridge/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

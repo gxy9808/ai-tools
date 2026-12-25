@@ -1,0 +1,8 @@
+{
+  "repo": "gxy9808/ai-tools",
+  "agent_id": "jump-01",
+  "allowed_user": "gxy9808",
+  "hmac_secret": "REPLACE_WITH_64_HEX_FROM_JUMPCTL_INIT",
+  "token": "github_pat_REPLACE_ME",
+  "api_base": "https://api.github.com"
+}
